@@ -1,0 +1,2 @@
+- ist noch statisch -> Link zu Issue/Roadmap
+- wie soll es aussehen?

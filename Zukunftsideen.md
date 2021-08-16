@@ -1,0 +1,5 @@
+- Zentralisierung der Requests
+- Usermanagement
+- dynamischere UI
+- Gamification Elemente
+- Händlerlogin

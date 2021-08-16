@@ -1,0 +1,1 @@
+- Visuelles Darstellen von User hat bereits gevoted

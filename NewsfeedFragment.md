@@ -1,0 +1,6 @@
+- Funktion?
+- Events (Link zum Backend-Wiki für Details und Aufbau)
+  - Message
+  - Update
+  - Poll
+  - Coupon

@@ -1,3 +1,8 @@
+# Architekturentscheidungen
+
+- [[Fragment]]
+- [[Kommunikation-Backend]]
+- [[Navigation]]
 # Hauptfenster
 
 - [[HomeFragment]]
@@ -5,3 +10,11 @@
 - [[VendorListFragment]]
 - [[CouponFragment]]
 
+# Design
+
+- [[Prototyp]]
+
+# Roadmap
+
+- [[Issues]]
+- [[Zukunftsideen]]
