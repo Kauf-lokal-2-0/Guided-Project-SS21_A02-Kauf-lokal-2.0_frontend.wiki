@@ -4,3 +4,4 @@
 - Gamification Elemente
 - Händlerlogin
 - Architekturdesign nach [Android Developer Guide](https://developer.android.com/jetpack/guide)
+- Daten im Cache zwischenspeichern
