@@ -6,4 +6,3 @@ Zum Setup und Konfigurieren des Projektes bitte das [README](https://github.com/
   - Auftrag
   - Ziele
   - Challenges
-  - Organisation (klauen vom A-Teil?)
