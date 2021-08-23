@@ -1,3 +1,7 @@
+# Home
+
+- [[Home]]
+
 # Projektablauf
 
 - [[Organisation]]
