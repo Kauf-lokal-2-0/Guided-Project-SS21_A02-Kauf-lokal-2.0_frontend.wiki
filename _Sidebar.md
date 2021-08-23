@@ -23,6 +23,7 @@
 
 - [[Prototyp]]
 - [[Material Design]]
+- [[Animation]]
 
 # Tests & Usability
 
