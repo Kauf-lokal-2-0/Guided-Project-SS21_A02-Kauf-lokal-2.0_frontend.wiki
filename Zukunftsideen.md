@@ -5,3 +5,4 @@
 - Händlerlogin
 - Architekturdesign nach [Android Developer Guide](https://developer.android.com/jetpack/guide)
 - Daten im Cache zwischenspeichern
+- Integration von Maps (aktuelle Position, Karte, interne Routen, etc.)
