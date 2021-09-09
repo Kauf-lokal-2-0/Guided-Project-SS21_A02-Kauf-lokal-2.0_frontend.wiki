@@ -20,3 +20,7 @@ Grundsätzlich verlief die Vorstellung und das folgende Sprint-Planning, ähnlic
 * Was habe ich bisher gemacht?
 * Was werde ich als nächstes tun?
 * Gab es Schwierigkeiten?
+
+Die Teilnahme war sehr gut, es haben sich grundsätzlich alle Teammitglieder eingebracht.
+In jedem Treffen wurde zudem der aktuelle Prototyp bezüglich Design und
+Funktionalität vorgestellt.
