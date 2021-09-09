@@ -1,5 +1,7 @@
 Für das Projekt wurde sich bereits zu Beginn darauf verständigt nach dem agilen Vorgehensmodell Scrum vorzugehen. Im Folgenden wird kurz auf die einzelnen Artefakte und deren Verwendung eingegangen.
+
 ### Daily
+
 Dailies bildeten einen wesentlichen Bestandteil bei der Planung und Durchführung des Projektes. In
 einem kurzen Zusammentreffen (meist 15 bis 20 Minuten) des ganzen Teams wurden
 die folgenden Fragen je Teammitglied durchlaufen:
