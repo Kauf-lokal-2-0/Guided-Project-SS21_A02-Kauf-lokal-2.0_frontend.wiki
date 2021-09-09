@@ -2,17 +2,16 @@ Für das Projekt wurde sich bereits zu Beginn darauf verständigt nach dem agile
 
 ### Daily
 
-Dailies bildeten einen wesentlichen Bestandteil bei der Planung und Durchführung des Projektes. In
-einem kurzen Zusammentreffen (meist 15 bis 20 Minuten) des ganzen Teams wurden
-die folgenden Fragen je Teammitglied durchlaufen:
+Dailies bildeten einen wesentlichen Bestandteil bei der Planung und Durchführung des Projektes. In einem kurzen Zusammentreffen (meist 15 bis 20 Minuten) des ganzen Teams wurden die folgenden Fragen je Teammitglied durchlaufen:
 
 * Was habe ich bisher gemacht?
 * Was werde ich als nächstes tun?
 * Gab es Schwierigkeiten?
 
 Auf diese Weise bleibt jeder auf dem aktuellen Stand bezüglich des Projektes und kann
-sich direkt mit dem gesamten Team austauschen und abstimmen.\\
+sich direkt mit dem gesamten Team austauschen und abstimmen.\
 Anders als bei Dailies üblich, konnten diese nicht täglich durchgeführt werden. Dieser Ansatz wäre jedoch in diesem Falle auch nicht sinnvoll gewesen, da es sich nicht um ein "Vollzeit-Projekt" handelt, an dem jeden Tag gearbeitet werden kann. Daher wurde sich auf zwei Tage in der Woche geeinigt, die mindestens einen Tag auseinander liegen, damit auch genug Zeit bleibt, bis dahin weitere Aufgaben erledigen zu können.
 
 ### Review und Sprint-Planning
 
+Bei den Reviews wurde dem Product Owner (Frau Prof. Zühlke) der aktuelle Stand des Projektes vorgestellt. Jedes Teammitglied konnte seine/ihre Ergebnisse vorstellen. Anders als bei den Dailies wurden nicht zwangsläufig alle Teammitglieder durchgegangen. Es musste jedoch mindestens jeweils eine Person aus dem Back-End und dem Front-End etwas vorzeigen, damit der ganzheitliche Stand des Projektes ersichtlich wurde. Anregungen und Diskussionen während und nach der Vorstellung waren ausdrücklich erwünscht und wurden immer wahrgenommen.
