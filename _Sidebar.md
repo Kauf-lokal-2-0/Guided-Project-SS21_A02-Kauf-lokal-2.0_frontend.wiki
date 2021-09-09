@@ -11,6 +11,8 @@
 - [[Fragment]]
 - [[Kommunikation-Backend]]
 - [[Navigation]]
+- [[Kartenintegration]]
+
 # Hauptfenster
 
 - [[HomeFragment]]
