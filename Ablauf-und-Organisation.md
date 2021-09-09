@@ -1,3 +1,5 @@
+## Scrum
+
 Für das Projekt wurde sich bereits zu Beginn darauf verständigt nach dem agilen Vorgehensmodell Scrum vorzugehen. Im Folgenden wird kurz auf die einzelnen Artefakte und deren Verwendung eingegangen.
 
 ### Daily
@@ -31,3 +33,19 @@ wurde sich jedoch für ein Wochen-Sprints entschieden. Die Absprache mit dem
 Product Owner musste aus unserer Sichtöfter erfolgen, um feststellen zu können, ob
 das Erwartete auch umgesetzt wird. Demnach erfolgte das Review und das Planning
 einmal wöchentlich (immer montags) für etwa 30 bis 60 Minuten.
+
+### Retrospektive
+
+Die Retrospektive wurde erst gegen Ende des Projektes eingeführt. Grund dafür war ein
+Konflikt, der jedoch im Laufe des Projektes gelöst werden konnte.\
+Mithilfe der Retrospektive sollte ein zusätzlicher Termin geschaffen werden, an dem alle Teammitglieder
+zusammenkommen und sich austauschen können. Im Fokus lagen dabei Probleme mit
+dem Projekt und/oder den Teammitgliedern. Ziel war es diese aufzuklären und gemeinsam
+zu lösen.\
+Unter der Verwendung bestimmter Methoden (z. B. Starfish Methode) wurde die Retrospektive einmal wöchentlich durchgeführt.
+
+### Backlog
+
+Im Backlog wurden anstehende Aufgaben definiert und festgehalten. Für die Sprints
+konnten diese dann den Teammitgliedern zugewiesen werden. Dafür wurde Jira genutzt.
+Das Backlog aus Jira wird folgend dargestellt.
