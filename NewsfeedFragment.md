@@ -34,7 +34,7 @@ Das [Event](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal
 
 ### Poll
 
-![Picture of the PollingFragment](assets/Screenshot_Newsfeed_Polling.png)
+[[assets/Screenshot_Newsfeed_Polling.png|width=300px]]
 
 Das [Pollobjekt](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/blob/master/app/src/main/java/com/example/guided_project_ss21_a02_kauf_lokal_20_frontend/model/Poll.kt) setzt sich aus folgenden Attributen zusammen:
 
@@ -48,7 +48,7 @@ Das [Pollobjekt](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-
 Sobald der User für eine Option abgestimmt hat, wird diese an das Backend geschickt, damit der User der Option zugeordnet und die Summe der Umfrageteilnehmer inkrementiert werden kann. Zusätzlich wird im Frontend ein visuelles Feedback für die Abstimmung angezeigt.
 Mithilfe einer ProgressBar wird die prozentuale Verteilung der Abstimmung visuell dargestellt. Diese Veränderung wird mithilfe einer [Animation](Animation.md) ansprechend angezeigt.
 
-![](assets/Newsfeed_Polling.gif)
+[[assets/Newsfeed_Polling.gif|width=300px]]
 
 ### Coupon
 
