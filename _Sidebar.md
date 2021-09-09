@@ -4,8 +4,7 @@
 
 # Projektablauf
 
-- [[Organisation]]
-- [[Ablauf]]
+- [[Ablauf und Organisation]]
 
 # Architekturentscheidungen
 
