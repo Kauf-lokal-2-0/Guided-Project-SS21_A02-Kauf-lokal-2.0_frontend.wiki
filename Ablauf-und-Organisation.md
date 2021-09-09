@@ -12,6 +12,7 @@ die folgenden Fragen je Teammitglied durchlaufen:
 
 Auf diese Weise bleibt jeder auf dem aktuellen Stand bezüglich des Projektes und kann
 sich direkt mit dem gesamten Team austauschen und abstimmen.
+
 Anders als bei Dailies üblich, konnten diese nicht täglich durchgeführt werden. Dieser Ansatz wäre jedoch in diesem Falle auch nicht sinnvoll gewesen, da es sich nicht um ein "Vollzeit-Projekt" handelt, an dem jeden Tag gearbeitet werden kann. Daher wurde sich auf zwei Tage in der Woche geeinigt, die mindestens einen Tag auseinander liegen, damit auch genug Zeit bleibt, bis dahin weitere Aufgaben erledigen zu können.
 
 ### Review und Sprint-Planning
