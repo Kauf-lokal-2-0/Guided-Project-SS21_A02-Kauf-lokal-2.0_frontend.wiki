@@ -14,4 +14,9 @@ Anders als bei Dailies üblich, konnten diese nicht täglich durchgeführt werde
 
 ### Review und Sprint-Planning
 
-Bei den Reviews wurde dem Product Owner (Frau Prof. Zühlke) der aktuelle Stand des Projektes vorgestellt. Jedes Teammitglied konnte seine/ihre Ergebnisse vorstellen. Anders als bei den Dailies wurden nicht zwangsläufig alle Teammitglieder durchgegangen. Es musste jedoch mindestens jeweils eine Person aus dem Back-End und dem Front-End etwas vorzeigen, damit der ganzheitliche Stand des Projektes ersichtlich wurde. Anregungen und Diskussionen während und nach der Vorstellung waren ausdrücklich erwünscht und wurden immer wahrgenommen.
+Bei den Reviews wurde dem Product Owner (Frau Prof. Zühlke) der aktuelle Stand des Projektes vorgestellt. Jedes Teammitglied konnte seine/ihre Ergebnisse vorstellen. Anders als bei den Dailies wurden nicht zwangsläufig alle Teammitglieder durchgegangen. Es musste jedoch mindestens jeweils eine Person aus dem Back-End und dem Front-End etwas vorzeigen, damit der ganzheitliche Stand des Projektes ersichtlich wurde. Anregungen und Diskussionen während und nach der Vorstellung waren ausdrücklich erwünscht und wurden immer wahrgenommen.\
+Grundsätzlich verlief die Vorstellung und das folgende Sprint-Planning, ähnlich den Dailies, anhand der Leitfragen:
+
+* Was habe ich bisher gemacht?
+* Was werde ich als nächstes tun?
+* Gab es Schwierigkeiten?
