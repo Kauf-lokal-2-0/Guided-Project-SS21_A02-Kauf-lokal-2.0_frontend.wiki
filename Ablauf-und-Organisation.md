@@ -23,4 +23,11 @@ Grundsätzlich verlief die Vorstellung und das folgende Sprint-Planning, ähnlic
 
 Die Teilnahme war sehr gut, es haben sich grundsätzlich alle Teammitglieder eingebracht.
 In jedem Treffen wurde zudem der aktuelle Prototyp bezüglich Design und
-Funktionalität vorgestellt.
+Funktionalität vorgestellt.\
+Das anschließende Sprint-Planning erfolgte, wie bereits erwähnt, anhand von Leitfragen.
+Ergänzende Aufgaben wurden eher im Review festgestellt und festgehalten. Die
+Sprint-Dauer wurde anfangs auf zwei Wochen festgelegt. Nach einer kurzen Einarbeitung
+wurde sich jedoch für ein Wochen-Sprints entschieden. Die Absprache mit dem
+Product Owner musste aus unserer Sichtöfter erfolgen, um feststellen zu können, ob
+das Erwartete auch umgesetzt wird. Demnach erfolgte das Review und das Planning
+einmal wöchentlich (immer montags) für etwa 30 bis 60 Minuten.
