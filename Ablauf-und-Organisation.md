@@ -1,6 +1,6 @@
 ## Aufteilung Sub-Teams
 
-Das Projekt bot die Gelegenheit sich in zwei Sub-Teams aufzuteilen. Das Team sah darin eine gute Möglichkeit flexibler und effizienter zu agieren, da 8 Teilnehmer zu viele sind um agil arbeiten zu können. Demnach wurde in die Sub-Teams Front-End und Back-End aufgeteilt. Das Front-End wurde mit 8 Personen besetzt, wohingegen das Back-End aus 3 Personen bestand. Begründet wird diese Aufteilung damit, dass das Front-End insgesamt als komplexer und aufwändiger angesehen wurde (neue Programmiersprache, neue Architektur, wenig Erfahrung in diesem Bereich, ...).\
+Das Projekt bot die Gelegenheit sich in zwei Sub-Teams aufzuteilen. Das Team sah darin eine gute Möglichkeit flexibler und effizienter zu agieren, da 8 Teilnehmer zu viele sind um agil arbeiten zu können. Demnach wurde in die Sub-Teams Front-End und Back-End aufgeteilt. Das Front-End wurde mit 5 Personen besetzt, wohingegen das Back-End aus 3 Personen bestand. Begründet wird diese Aufteilung damit, dass das Front-End insgesamt als komplexer und aufwändiger angesehen wurde (neue Programmiersprache, neue Architektur, wenig Erfahrung in diesem Bereich, ...).\
 Die Sub-Teams agierten für sich eigenständig (Organisation und Planung). Dafür wurden separate Treffen eingeplant. Der Schwerpunkt lag je Team, dem Namen entsprechend, auf der Entwicklung des Back-Ends oder des Front-Ends. Die jeweiligen Ergebnisse wurden in einem Zusammentreffen des gesamten Teams und des Product Owners besprochen (siehe folgenden Absatz).
 
 ## Scrum
