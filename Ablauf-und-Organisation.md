@@ -39,4 +39,5 @@ Konflikt, der jedoch im Laufe des Projektes gelöst werden konnte.\
 Mithilfe der Retrospektive sollte ein zusätzlicher Termin geschaffen werden, an dem alle Teammitglieder
 zusammenkommen und sich austauschen können. Im Fokus lagen dabei Probleme mit
 dem Projekt und/oder den Teammitgliedern. Ziel war es diese aufzuklären und gemeinsam
-zu lösen.
+zu lösen.\
+Unter der Verwendung bestimmter Methoden (z. B. Starfish Methode) wurde die Retrospektive einmal wöchentlich durchgeführt.
