@@ -31,3 +31,12 @@ wurde sich jedoch für ein Wochen-Sprints entschieden. Die Absprache mit dem
 Product Owner musste aus unserer Sichtöfter erfolgen, um feststellen zu können, ob
 das Erwartete auch umgesetzt wird. Demnach erfolgte das Review und das Planning
 einmal wöchentlich (immer montags) für etwa 30 bis 60 Minuten.
+
+### Retrospektive
+
+Die Retrospektive wurde erst gegen Ende des Projektes eingeführt. Grund dafür war ein
+Konflikt, der jedoch im Laufe des Projektes gelöst werden konnte.\
+Mithilfe der Retrospektive sollte ein zusätzlicher Termin geschaffen werden, an dem alle Teammitglieder
+zusammenkommen und sich austauschen können. Im Fokus lagen dabei Probleme mit
+dem Projekt und/oder den Teammitgliedern. Ziel war es diese aufzuklären und gemeinsam
+zu lösen.
