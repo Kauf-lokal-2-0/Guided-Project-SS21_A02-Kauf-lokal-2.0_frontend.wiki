@@ -49,3 +49,24 @@ Unter der Verwendung bestimmter Methoden (z. B. Starfish Methode) wurde die Retr
 Im Backlog wurden anstehende Aufgaben definiert und festgehalten. Für die Sprints
 konnten diese dann den Teammitgliedern zugewiesen werden. Dafür wurde Jira genutzt.
 Das Backlog aus Jira wird folgend dargestellt.
+
+***
+**Platzhalter Bild und Link zu Jira**
+***
+Auf einem Kanban Board (ebenfalls in Jira integriert) konnten anschließend die folgenden
+Punkte zu jedem Sprint nachvollzogen werden:
+
+* Welche Aufgaben müssen noch erledigt werden?
+* Welche Aufgabe wird aktuell von wem bearbeitet?
+* Welche Aufgaben sind bereits abgeschlossen und wer war zuletzt dafür zuständig?
+
+Auf diese Weise war der Projektverlauf zu jeder Zeit transparent.\
+Anfangs wurde das Tool von beiden Sub-Teams intensiv genutzt. Das Front-End-Team
+hat die Nutzung im Verlaufe des Projektes vernachlässigt. Grund dafür waren die
+zusätzlichen Treffen des Teams in dem sich bereits ausgetauscht wurde und eine Aufgabenzuweisung
+stattfand. Das führte zur Annahme, dass mehr Flexibilität herrscht.
+Rückblickend war es jedoch nachteilig, weil dadurch die Transparenz stark abgenommen
+hat und der Projektverlauf nicht mehr visuell dargestellt werden konnte. Dem
+Back-End-Team war somit oft nicht bewusst, welche Aufgaben aktuell im Front-End
+bearbeitet werden, oder sogar schon fertig sind. Diese Lücke konnte jedoch durch die
+häufigen Treffen und der Online-Kommunikation geschlossen werden.
