@@ -1,6 +1,5 @@
 ## Inhaltlich
 
-![Picture of the newsfeed](assets/Screenshot_Newsfeed.png|width=300px)
 [[assets/Screenshot_Newsfeed.png|width=300px]]
 
 Der Newsfeed ist eine Übersicht, die den Anwender darüber informiert, welche Änderungen im System vorgefallen sind. Dabei sind die Einträge in chronologischer Reihenfolge aufgelistet (Neuestes Ereignis zuerst).
