@@ -14,48 +14,7 @@ Bisherige Ereignisse können sein:
 
 Der Newsfeed fragt alle Events aus dem Backend ([Kommunikation mit dem Backend](Kommunikation-Backend.md)) an und stellt sie visuell dar. Um die Abfrage und Verarbeitung der Backend-Daten zu vereinfachen, wurde die Logik hier zweigeteilt. Das nachfolgende Schaubild zeigt die verschiedenen Objekte und ihre Beziehung untereinander.
 
-```plantuml
-@startuml
-object Event {
-  id: UUID
-  eventTypes: EventTypes
-  refID: UUID
-  vendorID: UUID
-  created: Date
-}
-object Poll {
-  id: UUID
-  title: String
-  vendorId: String
-  totalAmountVoters: Int
-  votingOptions: List<VotingOption>
-}
-object Coupon {
-  id: UUID
-  name: String
-  description: String
-  couponCode: Int
-  expiryDate: Date
-  value: Float
-  created: Date
-}
-object Update
-object Message {
-  id: UUID
-  message: String
-  created: Date
-  imageURL: String
-  title: String
-  vendorId: String
-}
-
-Event <|-- Poll
-Event <|-- Coupon
-Event <|-- Update
-Event <|-- Message
-@enduml
-
-```
+![](assets/EventsDiagram.png)
 
 > Für die Umsetzung der Events im Backend siehe: [Backend-Wiki](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend/wiki/Technisch)
 
