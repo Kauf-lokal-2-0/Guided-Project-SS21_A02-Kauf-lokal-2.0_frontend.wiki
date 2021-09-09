@@ -1,3 +1,5 @@
+## Scrum
+
 Für das Projekt wurde sich bereits zu Beginn darauf verständigt nach dem agilen Vorgehensmodell Scrum vorzugehen. Im Folgenden wird kurz auf die einzelnen Artefakte und deren Verwendung eingegangen.
 
 ### Daily
@@ -41,3 +43,9 @@ zusammenkommen und sich austauschen können. Im Fokus lagen dabei Probleme mit
 dem Projekt und/oder den Teammitgliedern. Ziel war es diese aufzuklären und gemeinsam
 zu lösen.\
 Unter der Verwendung bestimmter Methoden (z. B. Starfish Methode) wurde die Retrospektive einmal wöchentlich durchgeführt.
+
+### Backlog
+
+Im Backlog wurden anstehende Aufgaben definiert und festgehalten. Für die Sprints
+konnten diese dann den Teammitgliedern zugewiesen werden. Dafür wurde Jira genutzt.
+Das Backlog aus Jira wird folgend dargestellt.
