@@ -3,9 +3,9 @@
 * Usermanagement
 * dynamischere UI
 * Gamification Elemente
- * Glücksrad 
- * Spiele 
-* * Ausbau des Rewardsystems 
+ *  Glücksrad 
+ *  Spiele 
+ *  Ausbau des Rewardsystems 
 * Händlerlogin
 * Angebotsbereich ausbauen
 * Eventbereich ausbauen 
