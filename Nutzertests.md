@@ -1,4 +1,4 @@
-**Einführung **
+**Einführung**
 
 Das Ziel des Guided Projects „KaufLokal“ 2.0 war es eine basierend auf vorherigen Konzeptionen eine App zu implementieren, die viele wichtige Funktionen und Eigenschaften beinhaltet. Die Implementierung der erwünschten Funktionen wurden abgeschlossen. Das Projekt, bedingt durch die Größe und Komplexität, geht über mehrere Semester. Aufgrund beschränkter Zeit wurden viele Funktionen und Features nicht miteingefügt und wurden in die Kategorie „schön zu haben, aber nur bei genügend Zeit“ untergeordnet. Viele wichtige Bereiche und Schlüsselfunktionen wurden implementiert und die App wurde zum Ende des Projektes einsetzbereit.   
 
@@ -10,7 +10,7 @@ Mit dem Fertigstellen der KaufLokal 2.0 App wurde es notwendig Feedback einzuhol
 
 Durch die Situation und die Konsequenzen durch COVID war ein Onlinetest die einzige Möglichkeit Feedback zu erhalten. Dazu wurden fünf außenstehende Personen eingeladen Feedback zu geben.  Diese fünf Personen erhielten eine Einführung in die Situation und sollten sich danach mit minimalen Kommentaren durch die App arbeiten. Nach dem jeder Bereich und jede Funktion betrachtet wurde, erhielten die Teilnehmer 6 Fragen. Nach den Fragen wurde eine Umfrage gemacht in dem die Teilnehmer zu 6 weiteren Fragen eine Zahl von 1 bis 10 nannten. 
 
-**Auswertung **
+**Auswertung**
 
 Die folgende Betrachtung basiert auf den Antworten der Teilnehmer. 
 
