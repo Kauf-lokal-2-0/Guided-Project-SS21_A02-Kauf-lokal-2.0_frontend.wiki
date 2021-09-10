@@ -6,7 +6,7 @@ Die fertiggestellten Funktionen und Bereiche sind das Titelbild mit einem ersten
 
 Mit dem Fertigstellen der KaufLokal 2.0 App wurde es notwendig Feedback einzuholen, um ein besseres Verständnis über das erreichte zu erhalten, sowie um Ideen und Verbesserungsvorschläge an das nächste Team für das KaufLokal 3.0 Projekt weiterzugeben. 
 
-**Vorgehensweise **
+**Vorgehensweise**
 
 Durch die Situation und die Konsequenzen durch COVID war ein Onlinetest die einzige Möglichkeit Feedback zu erhalten. Dazu wurden fünf außenstehende Personen eingeladen Feedback zu geben.  Diese fünf Personen erhielten eine Einführung in die Situation und sollten sich danach mit minimalen Kommentaren durch die App arbeiten. Nach dem jeder Bereich und jede Funktion betrachtet wurde, erhielten die Teilnehmer 6 Fragen. Nach den Fragen wurde eine Umfrage gemacht in dem die Teilnehmer zu 6 weiteren Fragen eine Zahl von 1 bis 10 nannten. 
 
@@ -18,7 +18,7 @@ Die folgende Betrachtung basiert auf den Antworten der Teilnehmer.
 
 Die ersten Gedanken zu der App waren so gut wie ausschließlich positiv. Die meisten Aspekte in zu den ersten Gedanken zu der App basierten auf einer guten Idee und einer sehr übersichtlichen App. Viele Teilnehmer hielten das schlichte Design und die vielen Farben sehr positiv. Auch das Titelbild wurde häufig gelobt für das Design. Es gab immer wieder kleine Unklarheiten zu bestimmten Elementen wie den Punkten und den Level. Da es selten Apps gibt, bei denen alles auf sofort klar ist, wahren die Unklarheiten kein großes Problem. Nur eine Person kommentierte das die App kompliziert aussieht und man ein Tutorial anbieten könnte.
 
-**2.Was gab es Positives an der App? **
+**2.Was gab es Positives an der App?**
 
 In der Befragung nach den positiven Aspekten der App wurde viel über das Design gesprochen. So gut wie allen Teilnehmern gefiel das einfache Design und die sehr übersichtliche App. Die meisten Teilnehmer fanden sich sehr gut zurecht. So wurde auch das Farbdesign angesprochen und gerade das Benutzen der Logofarben der einzelnen Läden kam gut an, auch wenn es da Fragen gab bezüglich der Funktionalität bei Läden ohne ein Logo. 
 Am Anfang fokussierten sich die Teilnehmer an das Design. Mit weiterem Nachfragen wurden dann ersichtlich, dass den Teilnehmern viele der Funktionen in der App gefielen. Die Couponübersicht war gut und sehr nützlich. Newsfeed wurde positiv erwähnt und auch die Möglichkeit später zu filtern ist gut. Auch die Umfrage war gut gemacht da sie leicht und schnell auszufüllen ist. Die Ladenübersicht ist potenziell sehr nützlich, wenn man in anderen Städten unterwegs ist. 
@@ -44,7 +44,7 @@ Diese Frage wurde von jedem Teilnehmer mit großer Skepsis getroffen, da die Vor
 
 Viele Teilnehmer sagten demensprechend nein. Weiterfolgend wurde spekuliert wie man aus dem nein ein ja machen könnte und der Fokus war eindeutig auf den Angeboten. Wenn die Angebote sehr gut sind und die Rabatte auch sehr gut sind, dann wäre es möglich. Gamificationaspekte erhielten wenig Relevanz (wenn dann nur ein kurzfristiger Boost). Coupons und auch Veranstaltungen in der Innenstadt wurden hingegen als wichtig gesehen.   
 
-**5.Was könnte man auf Anhieb verbessern? **
+**5.Was könnte man auf Anhieb verbessern?**
 
 Auf die Frage was man auf Anhieb verbessern könnte gab es viele Antworten mit Kleinigkeiten wie: 
 
@@ -55,7 +55,7 @@ Auf die Frage was man auf Anhieb verbessern könnte gab es viele Antworten mit K
 -Beim Anklicken auf „geöffnet“ und „geschlossen“ ein Pop-up für die Zeiten. 
 -Coupons sollten wie beim Newsfeed teilbar sein „share“.
 
-**6.Was wären wünschenswerte Funktionen? **
+**6.Was wären wünschenswerte Funktionen?**
 
 Die Teilnehmer beantworteten die Frage was für Funktionen sie gerne noch sehen würden und was der App helfen könnte attraktiver zu werden. Es wurden viele Punkte genannt. Hier sind die wichtigsten Kommentare:
 
