@@ -30,4 +30,3 @@ Der größte Test einer App ist wie viele Menschen diese benutzen.
 1 ist niemals
 10 ist auf jeden Fall. 
 
-![https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/blob/8ab1552679bac2cd7808ade46ded982f9a216bf7/Umfrage.png](Umfrage)
