@@ -1,5 +1,5 @@
 **Zukunftsideen durch das "KaufLokal" 2.0 Team**
-Zentralisierung der Requests
+* Zentralisierung der Requests
 * Usermanagement
 * dynamischere UI
 * Gamification Elemente
