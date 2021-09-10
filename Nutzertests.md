@@ -57,7 +57,8 @@ Auf die Frage was man auf Anhieb verbessern könnte gab es viele Antworten mit K
 
 ### 6.Was wären wünschenswerte Funktionen?
 
-Die Teilnehmer beantworteten die Frage was für Funktionen sie gerne noch sehen würden und was der App helfen könnte attraktiver zu werden. Es wurden viele Punkte genannt. Siehe [Zukunftsideen](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend.wiki.git)
+Die Teilnehmer beantworteten die Frage was für Funktionen sie gerne noch sehen würden und was der App helfen könnte attraktiver zu werden. Es wurden viele Punkte genannt. Siehe [Zukunftsideen](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend.wiki.git) [Zukunftsideen]https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/wiki/Zukunftsideen
+[[Zukunftsideen.md]]
 
 
 
