@@ -57,14 +57,8 @@ Auf die Frage was man auf Anhieb verbessern könnte gab es viele Antworten mit K
 
 **6.Was wären wünschenswerte Funktionen?**
 
-Die Teilnehmer beantworteten die Frage was für Funktionen sie gerne noch sehen würden und was der App helfen könnte attraktiver zu werden. Es wurden viele Punkte genannt. Hier sind die wichtigsten Kommentare:
+Die Teilnehmer beantworteten die Frage was für Funktionen sie gerne noch sehen würden und was der App helfen könnte attraktiver zu werden. Es wurden viele Punkte genannt. Siehe 
 
-* Ein Bereich in der App in dem alle favorisierten Elemente zu finden sind. 
-* Es gibt eine Ladenübersicht in Listenform. Eine Mapansicht wäre nützlich. Diese Ansicht würde es ermöglichen sofort zu wissen wo die Person hingehen soll. 
-* Es ist wichtig vieles zu individualisieren und jede Funktion dazu ist gut. Diesbezüglich ist ein sehr guter Notificationfilter wichtig.
-* Eine Funktion in dem man eigene Coupons einlesen kann wäre sehr nützlich. Dazu gehören unter anderem Geschenkgutscheine. 
-* Eine extra Seite für Angebote. Die Couponübersicht gefiel dem Teilnehmer und eine ähnliche Seite für Angebote wäre eine gute Funktion. 
-* Eine Rewardübersicht und eine Übersicht über Belohnung bei einem Levelaufstieg
 
 
 
