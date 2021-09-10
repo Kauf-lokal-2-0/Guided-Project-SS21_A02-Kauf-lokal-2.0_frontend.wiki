@@ -30,3 +30,4 @@ Der größte Test einer App ist wie viele Menschen diese benutzen.
 1 ist niemals
 10 ist auf jeden Fall. 
 
+[[assets/Umfrage.png|width=300px]]
