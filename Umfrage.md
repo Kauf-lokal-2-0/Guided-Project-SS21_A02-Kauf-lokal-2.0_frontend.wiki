@@ -32,4 +32,6 @@ Der größte Test einer App ist wie viele Menschen diese benutzen.
 
 ![](assets/Umfrage.png)
 
-![](assets\Umfrage.png)
+[[assets/Screenshot_Newsfeed.png|width=300px]]
+
+[[assets/Umfrage.png|width=300px]]
