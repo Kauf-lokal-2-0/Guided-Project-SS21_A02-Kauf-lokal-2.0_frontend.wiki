@@ -3,7 +3,12 @@
 * Usermanagement
 * dynamischere UI
 * Gamification Elemente
+* * Glücksrad 
+* * Spiele 
+* * Ausbau des Rewardsystems 
 * Händlerlogin
+* Angebotsbereich ausbauen
+* Eventbereich ausbauen 
 * Architekturdesign nach [Android Developer Guide](https://developer.android.com/jetpack/guide)
 * Daten im Cache zwischenspeichern
 * Integration von Maps (aktuelle Position, Karte, interne Routen, etc.)
