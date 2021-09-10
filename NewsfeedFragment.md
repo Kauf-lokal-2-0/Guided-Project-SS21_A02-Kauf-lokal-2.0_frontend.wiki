@@ -12,13 +12,13 @@ Bisherige Ereignisse können sein:
 
 ## Technisch
 
-Der Newsfeed fragt alle Events aus dem Backend ([Kommunikation mit dem Backend](Kommunikation-Backend.md)) an und stellt sie visuell dar. Um die Abfrage und Verarbeitung der Backend-Daten zu vereinfachen, wurde die Logik hier zweigeteilt. Das nachfolgende Schaubild zeigt die verschiedenen Objekte und ihre Beziehung untereinander.
+Der Newsfeed fragt alle Events aus dem Backend ([Kommunikation mit dem Backend](Kommunikation-Backend)) an und stellt sie visuell dar. Um die Abfrage und Verarbeitung der Backend-Daten zu vereinfachen, wurde die Logik hier zweigeteilt. Das nachfolgende Schaubild zeigt die verschiedenen Objekte und ihre Beziehung untereinander.
 
 ![](assets/EventsDiagram.png)
 
 > Für die Umsetzung der Events im Backend siehe: [Backend-Wiki](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend/wiki/Technisch)
 
-Auf diese Weise ist es möglich für die übersichtliche Übersicht aller Events zunächst nur die Events aus dem Backend anzufragen. Nachdem die [RecyclerView](TODO:) aufgebaut ist, kann der Anwender alle Elemente, bis auf das [Update](#update) anklicken. Je nachdem welches Event angeklickt wird, das entsprechende Fragment (MessageFragment oder PollFragment) geöffnet. Dabei wird jedes mal die Eventinstanz ([[SafeArgs](Navigation)]) mitgeschickt. Anhand der ```refID``` ist es anschließend möglich, dass Backend erneut anzufragen. Dieses mal wird jedoch das spezische Eventobjekt (Poll, Coupon, Message) verwendet.
+Auf diese Weise ist es möglich für die übersichtliche Übersicht aller Events zunächst nur die Events aus dem Backend anzufragen. Nachdem die [RecyclerView](TODO:) aufgebaut ist, kann der Anwender alle Elemente, bis auf das [Update](#update) anklicken. Je nachdem welches Event angeklickt wird, das entsprechende Fragment (MessageFragment oder PollFragment) geöffnet. Dabei wird jedes mal die Eventinstanz ([[SafeArgs](Navigation#safeargs)]) mitgeschickt. Anhand der ```refID``` ist es anschließend möglich, dass Backend erneut anzufragen. Dieses mal wird jedoch das spezische Eventobjekt (Poll, Coupon, Message) verwendet.
 
 ### Event
 
@@ -46,7 +46,7 @@ Das [Pollobjekt](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-
   * Sie beinhaltet eine ID, einen Titel und die Anzahl der Umfrageteilnehmer, die sich für diese Abstimmungsmöglichkeit entschieden haben
 
 Sobald der User für eine Option abgestimmt hat, wird diese an das Backend geschickt, damit der User der Option zugeordnet und die Summe der Umfrageteilnehmer inkrementiert werden kann. Zusätzlich wird im Frontend ein visuelles Feedback für die Abstimmung angezeigt.
-Mithilfe einer ProgressBar wird die prozentuale Verteilung der Abstimmung visuell dargestellt. Diese Veränderung wird mithilfe einer [Animation](Animation.md) ansprechend angezeigt.
+Mithilfe einer ProgressBar wird die prozentuale Verteilung der Abstimmung visuell dargestellt. Diese Veränderung wird mithilfe einer [Animation](Animation) ansprechend angezeigt.
 
 [[assets/Newsfeed_Polling.gif|width=300px]]
 
@@ -62,7 +62,7 @@ Das [Couponobjekt](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kau
 * value der Prozentwert für den Coupon
 * created als Erstellungsdatum des Coupons
 
-Da ein Coupon-Ereignis im Newsfeed bedeutet, dass ein Händler einen neuen angelegt hat, wird der Nutzer an das [[CouponFragment]] weitergeleitet. Dabei wird der entsprechende Coupon direkt in der Großansicht angezeigt. Diese Art der Navigation wurde mithilfe des [Navigationsgraphen](Navigation.md) implementiert.
+Da ein Coupon-Ereignis im Newsfeed bedeutet, dass ein Händler einen neuen angelegt hat, wird der Nutzer an das [[CouponFragment]] weitergeleitet. Dabei wird der entsprechende Coupon direkt in der Großansicht angezeigt. Diese Art der Navigation wurde mithilfe des [Navigationsgraphen](Navigation) implementiert.
 
 [[assets/Newsfeed_Coupon.gif|width=300px]]
 
