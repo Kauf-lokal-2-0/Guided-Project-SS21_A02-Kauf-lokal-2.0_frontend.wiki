@@ -28,13 +28,13 @@ Am Anfang fokussierten sich die Teilnehmer an das Design. Mit weiterem Nachfrage
 
 Viele der Antworten waren mit einigen Ausnahmen ähnlich, bei den negativen Bereichen und Aspekten der App gab es sehr große Abweichungen bei den Teilnehmern. Hier gab es sehr viele unterschiedliche Punkte. Da eine Zusammenfassung den Antworten nicht gerecht wird gibt es hier eine Sammlung aller wichtigen Kommentare: 
 
--Update sollte nicht in dem Newsfeed drin sein. 
--Hauptseite ist nicht klar genug. Was ist EXP? Was ist das Level und warum braucht man das? 
--Layout und Design langweilig für erfahrene Handynutzer. Layout und Design leicht vergesslich.  
--Newsfeed ist nicht sofort eindeutig. Newsfeed ist zu grau und braucht Farben. 
--Viel zu wenig Informationen über die Punkte und Level. Es braucht einen Bereich mit Rewards und was die Level machen. 
--Verbindung der App und der EXP nicht klar. 
--Ladenübersicht unnötig da die Infos auch in Google Maps erhältlich sind.
+* Update sollte nicht in dem Newsfeed drin sein. 
+* Hauptseite ist nicht klar genug. Was ist EXP? Was ist das Level und warum braucht man das? 
+* Layout und Design langweilig für erfahrene Handynutzer. Layout und Design leicht vergesslich.  
+* Newsfeed ist nicht sofort eindeutig. Newsfeed ist zu grau und braucht Farben. 
+* Viel zu wenig Informationen über die Punkte und Level. Es braucht einen Bereich mit Rewards und was die Level machen. 
+* Verbindung der App und der EXP nicht klar. 
+* Ladenübersicht unnötig da die Infos auch in Google Maps erhältlich sind.
 
 Bei den negativen Aspekten der App kommen viele der persönlichen Präferenzen in den Vordergrund und dadurch sind die Kommentare so unterschiedlich. Einige Kommentare sind gut für ein Feedback zu gebrauchen, wie die Erklärungen für die Punkte und Level. Andere Kommentare muss man analysieren, wie der Kommentar über die Ladenübersicht. 
 
