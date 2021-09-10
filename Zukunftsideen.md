@@ -1,4 +1,4 @@
-Zukunftsideen durch das "KaufLokal" 2.0 Team### 
+### Zukunftsideen durch das "KaufLokal" 2.0 Team 
 * Zentralisierung der Requests
 * Usermanagement
 * dynamischere UI
