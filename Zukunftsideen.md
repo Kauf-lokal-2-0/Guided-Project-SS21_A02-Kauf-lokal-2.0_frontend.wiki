@@ -1,4 +1,4 @@
-**Zukunftsideen durch das "KaufLokal" 2.0 Team**
+Zukunftsideen durch das "KaufLokal" 2.0 Team### 
 * Zentralisierung der Requests
 * Usermanagement
 * dynamischere UI
@@ -10,7 +10,7 @@
 * Daten im Cache zwischenspeichern
 * Integration von Maps (aktuelle Position, Karte, interne Routen, etc.)
 
-**Wünschenswerte Funktionen anhand der Usertests**
+### Wünschenswerte Funktionen anhand der Usertests
 * Ein Bereich für alle favorisierten Elemente
 * Ladenübersicht als eine Mapansicht wäre nützlich
 * Sehr guter Notificationfilter. Je mehr Individualisierbarkeit desto besser. 
