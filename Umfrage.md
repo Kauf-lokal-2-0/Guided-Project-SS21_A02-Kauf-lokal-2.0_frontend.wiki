@@ -30,8 +30,6 @@ Der größte Test einer App ist wie viele Menschen diese benutzen.
 1 ist niemals
 10 ist auf jeden Fall. 
 
-![](assets/Umfrage.png)
+![Abbildung 1 Umfrage](assets/Umfrage.png)
 
-[[assets/Screenshot_Newsfeed.png|width=300px]]
-
-[[assets/Umfrage.png|width=300px]]
+Abbildung 1 zeigt die Ergebnisse der Umfrage in Reihenfolge . Man erkennt das die meisten Teilnehmer nur sehr selten in die Innenstadt gehen, aber es ihnen nicht egal ist ob die Innenstädte besucht werden oder nicht. Die Ergebnisse zu der App zeigen, dass die App sehr intuitive ist und viele der wünschenswerten Funktionen schon drin sind. Auch die Bereitschaft die App zu benutzen ist auf einem guten Bereich. 
