@@ -18,7 +18,7 @@ Der Newsfeed fragt alle Events aus dem Backend ([Kommunikation mit dem Backend](
 
 > Für die Umsetzung der Events im Backend siehe: [Backend-Wiki](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend/wiki/Technisch)
 
-Auf diese Weise ist es möglich für die übersichtliche Übersicht aller Events zunächst nur die Events aus dem Backend anzufragen. Nachdem die [RecyclerView](TODO:) aufgebaut ist, kann der Anwender alle Elemente, bis auf das [Update](#update) anklicken. Je nachdem welches Event angeklickt wird, das entsprechende Fragment (MessageFragment oder PollFragment) geöffnet. Dabei wird jedes mal die Eventinstanz ([SafeArgs](Navigation.md)) mitgeschickt. Anhand der ```refID``` ist es anschließend möglich, dass Backend erneut anzufragen. Dieses mal wird jedoch das spezische Eventobjekt (Poll, Coupon, Message) verwendet.
+Auf diese Weise ist es möglich für die übersichtliche Übersicht aller Events zunächst nur die Events aus dem Backend anzufragen. Nachdem die [RecyclerView](TODO:) aufgebaut ist, kann der Anwender alle Elemente, bis auf das [Update](#update) anklicken. Je nachdem welches Event angeklickt wird, das entsprechende Fragment (MessageFragment oder PollFragment) geöffnet. Dabei wird jedes mal die Eventinstanz ([[SafeArgs](Navigation)]) mitgeschickt. Anhand der ```refID``` ist es anschließend möglich, dass Backend erneut anzufragen. Dieses mal wird jedoch das spezische Eventobjekt (Poll, Coupon, Message) verwendet.
 
 ### Event
 
