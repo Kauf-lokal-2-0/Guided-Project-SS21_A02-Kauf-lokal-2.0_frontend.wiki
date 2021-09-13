@@ -10,7 +10,7 @@ Unter dem Balken gibt es eine Sammlung an Aufgaben, die erfüllt werden können 
 
 
 ## Nächste Schritte 
-Der Homescreen ist statisch und in den nächsten Schritten muss dieser dynamisch gemacht werden und es müssen weitere Gamification Elemente implenetiert werden. Für mehr Information und Aufgaben siehe [Zukunftsideen](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/wiki/Zukunftsideen). 
+Der Homescreen ist statisch und in den nächsten Schritten muss dieser dynamisch gemacht werden und es müssen weitere Gamification Elemente implementiert werden. Für mehr Information und Aufgaben siehe [Zukunftsideen](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/wiki/Zukunftsideen). 
 
 
 
