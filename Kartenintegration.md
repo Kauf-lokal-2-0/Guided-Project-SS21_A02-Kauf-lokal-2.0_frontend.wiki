@@ -11,3 +11,30 @@ Die Verwendung dieser Kartenintegration hätte grundsätzlich gut funktioniert, 
 Bei der Implementierung kam es zudem zu vielen Fehlern zum Beispiel durch deprecated Code. Die Dokumentation ist leider ebenfalls nicht hilfreich gewesen, da die Beispiele überwiegend in Java und anhand von Activities zur Verfügung gestellt wurden. Programmiert wurde jedoch in der Programmiersprache Kotlin und die Architektur baut auf Fragmenten statt Activities auf. Auch Entwickler-Foren wie Stackoverflow konnten nach langer Recherche keine Abhilfe schaffen. Schließlich wurde sich, auch auf Rat von Herrn Petersen - einem wissenschaftlichen Mitarbeiter der TH Köln, gegen die Nutzung von osmdroid entschieden.
 
 ## Google Maps
+
+Auf Google Maps sollte anfangs verzichtet werden, da bevorzugt Open Source genutzt werden sollte. Jedoch konnte keine gut funktionierende Alternative gefunden werden.
+
+Für die Integration muss ein Verrechnungskonto erstellt und die Abrechnung aktiviert werden. Die Preise ergeben sich je nach Nutzung. Das Preismodell nennt Google "Pay as you go". Die Konditionen sind folgend abgebildet.
+
+[[assets/Maps_Kosten.png]]
+
+Demnach wäre der bloße Aufruf der Karte kostenlos. Daher erschließt sich der Sinn eines Verrechnungskontos an der Stelle nicht. Ergänzend muss zur Nutzung bei allen Anfragen ein API-Schlüssel verwendet werden. Aufgrund von Zeitmangel wurde sich vorerst dagegen entschieden Google Maps "direkt" in der App zu integrieren.\
+Stattdessen wurde sich dazu entschieden die Intent-Funktionalität zu Nutzen, um Maps außerhalb der App zu öffnen. Auf diese Weise wird Google Maps mit den vorhandenen Händler-Daten (Adresse und Name) geöffnet, sofern es auf dem Gerät installiert ist. Andernfalls wird der Browser geöffnet und Google Maps darüber aufgerufen und verwendet.
+
+Der Code zum Aufruf wird folgend dargestellt.
+
+<pre><code>holder.routeButton.setOnClickListener {
+    val gmmIntentUri = Uri.parse("geo:0,0?q=${vendor.name} ${vendor.address.zipCode} ${vendor.address.place} ${vendor.address.street} 
+    ${vendor.address.houseNr}")
+    val mapIntent: Intent = Intent(Intent.ACTION_VIEW, gmmIntentUri)
+    mapIntent.setPackage("com.google.android.apps.maps")
+    holder.routeButton.context.startActivity(mapIntent)
+}</code></pre>
+
+***
+PLATZHALTER GIF
+***
+
+>Links zur Integration von Google Maps und den Konditionen\
+[Google Maps Integration](https://developers.google.com/maps/documentation/android-sdk/start)\
+[Nutzung und Abrechnung](https://developers.google.com/maps/documentation/android-sdk/usage-and-billing)
