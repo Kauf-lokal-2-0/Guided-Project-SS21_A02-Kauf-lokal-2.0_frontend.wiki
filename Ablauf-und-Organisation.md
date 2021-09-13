@@ -55,15 +55,18 @@ Im Backlog wurden anstehende Aufgaben definiert und festgehalten. Für die Sprin
 konnten diese dann den Teammitgliedern zugewiesen werden. Dafür wurde Jira genutzt.
 Das Backlog aus Jira wird folgend dargestellt.
 
-***
-**Platzhalter Bild und Link zu Jira**
-***
+[[assets/Jira_Backlog.png|width=800px]]
+
 Auf einem Kanban Board (ebenfalls in Jira integriert) konnten anschließend die folgenden
 Punkte zu jedem Sprint nachvollzogen werden:
 
 * Welche Aufgaben müssen noch erledigt werden?
 * Welche Aufgabe wird aktuell von wem bearbeitet?
 * Welche Aufgaben sind bereits abgeschlossen und wer war zuletzt dafür zuständig?
+
+Das Board ist folgend abgebildet.
+
+[[assets/Jira_Board.png|width=800px]]
 
 Auf diese Weise war der Projektverlauf zu jeder Zeit transparent.\
 Anfangs wurde das Tool von beiden Sub-Teams intensiv genutzt. Das Frontend-Team
