@@ -37,6 +37,6 @@ PLATZHALTER GIF
 
 Eine direkte Integration in der App ist geplant, siehe auch [[Zukunftsideen]].
 
->Links zur Integration von Google Maps und den Konditionen\
+>Links zur Integration von Google Maps und den Konditionen zur Verwendung\
 [Google Maps Integration](https://developers.google.com/maps/documentation/android-sdk/start)\
 [Nutzung und Abrechnung](https://developers.google.com/maps/documentation/android-sdk/usage-and-billing)
