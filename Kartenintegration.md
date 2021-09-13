@@ -35,7 +35,7 @@ Der Code zum Aufruf wird folgend dargestellt.
 PLATZHALTER GIF
 ***
 
-Zukünftig ist eine direkte Integration in der App erstrebenswert, siehe auch [[Zukunftsideen]].
+Eine direkte Integration in der App ist geplant, siehe auch [[Zukunftsideen]].
 
 >Links zur Integration von Google Maps und den Konditionen\
 [Google Maps Integration](https://developers.google.com/maps/documentation/android-sdk/start)\
