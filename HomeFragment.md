@@ -1,7 +1,6 @@
+## Homefragment
 
 [[assets/Screenshot_Home.png|width=300px]]
-
-[[assets/Screenshot_Newsfeed.png|width=300px]]
 
 
 Der Homescreen ist einfach gehalten und fokussiert sich auf die individuellen gamification Bereiche des Benutzers. Sobald die App gestartet wird gibt es einen Willkommensgruß. Dazu wird das Level angezeigt, sowie die Progression in dem jeweiligen Level in einem Balken, der sich mit exp (Erfahrungspunkte, die bei der Erfüllung von Aufgaben an den User verteilt werden) weiter füllt. Sobald der Balken gefüllt ist erreicht man das nächste Level. Wie viele exp man genau braucht wird über dem Balken angezeigt.  
