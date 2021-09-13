@@ -35,6 +35,8 @@ Der Code zum Aufruf wird folgend dargestellt.
 PLATZHALTER GIF
 ***
 
+Die Dokumentation zu Intents kann [hier](https://developer.android.com/reference/kotlin/android/content/Intent) aufgerufen werden.
+
 Eine direkte Integration in der App ist geplant, siehe auch [[Zukunftsideen]].
 
 >Links zur Integration von Google Maps und den Konditionen zur Verwendung\
