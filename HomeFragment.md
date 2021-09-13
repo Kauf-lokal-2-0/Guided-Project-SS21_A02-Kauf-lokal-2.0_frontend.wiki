@@ -1,5 +1,5 @@
 
-[[(assets/Screenshot_Home.png|width=300px]]
+[[assets/Screenshot_Home.png|width=300px]]
 
 [[assets/Screenshot_Newsfeed.png|width=300px]]
 
