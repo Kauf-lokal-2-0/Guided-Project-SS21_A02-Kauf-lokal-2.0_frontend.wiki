@@ -35,6 +35,8 @@ Der Code zum Aufruf wird folgend dargestellt.
 PLATZHALTER GIF
 ***
 
+Zukünftig ist eine direkte Integration erstrebenswert, siehe auch [[Zukunftsideen]].
+
 >Links zur Integration von Google Maps und den Konditionen\
 [Google Maps Integration](https://developers.google.com/maps/documentation/android-sdk/start)\
 [Nutzung und Abrechnung](https://developers.google.com/maps/documentation/android-sdk/usage-and-billing)
