@@ -1,5 +1,5 @@
 
-![Homescreen](assets/Screenshot_Home.png)
+![Homescreen](assets/Screenshot_Home.png|width=300px)
 
 
 
