@@ -48,7 +48,7 @@ Das [Pollobjekt](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-
 Sobald der User für eine Option abgestimmt hat, wird diese an das Backend geschickt, damit der User der Option zugeordnet und die Summe der Umfrageteilnehmer inkrementiert werden kann. Zusätzlich wird im Frontend ein visuelles Feedback für die Abstimmung angezeigt.
 Mithilfe einer ProgressBar wird die prozentuale Verteilung der Abstimmung visuell dargestellt. Diese Veränderung wird mithilfe einer [Animation](Animation) ansprechend angezeigt.
 
-[[assets/Newsfeed_Polling.gif|width=300px]]
+[[assets/Newsfeed_Polling2.gif|width=300px]]
 
 ### Coupon
 
