@@ -1,8 +1,12 @@
 Willkommen zum Kauf Lokal 2.0 (Frontend) Wiki!
 
-Zum Setup und Konfigurieren des Projektes bitte das [README](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend) einsehen.
+* Zum Setup und Konfigurieren des Projektes bitte das [README](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend) einsehen.
+* Zum Wiki und Implementierung des Backends bitte das dazugehörige [Repository](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_backend) einsehen.
 
-- Einführung ins Projekt
-  - Auftrag
-  - Ziele
-  - Challenges
+### Aufgabe
+
+Im Rahmen des Guided Project „Kauf Lokal 2.0“ soll von den Studierenden ein Prototyp einer mobilen Applikation konzipiert, entwickelt und validiert werden. Dieser Prototyp dient als erster Evaluationsschritt zur Unterstützung von lokalen Händlern. Dabei wird stets auf moderne und bereits etablierte Designabläufe geachtet. Betreut wird das Projekt von der Product Owner Frau Prof. Dr. Zühlke und unterstützt vom Unternehmen Horn&Company. 
+
+
+### Zielsetzung
+Das Gesamtteam wurde zu Beginn des Semesters mit dem Hauptthema des Projektes konfrontiert. Hier wurde dem Team das allgemeine Themenfeld der lokalen Händler und deren aktuelle Lage vermittelt. Für eine schnelle Hilfe der lokalen Händler wurde vom Product Owner eine Applikation vorgeschlagen, welche in diesem Semester und im Laufe dieses Projektes umgesetzt werden sollte.
