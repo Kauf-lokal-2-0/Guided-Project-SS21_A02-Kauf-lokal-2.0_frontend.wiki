@@ -10,5 +10,11 @@ Eine Dokumentation und erste Schritte sind unter dem folgenden Link zu finden: [
 Jedes Fragment besitzt einen eigenen Lebenszyklus. Abhängig von der Navigation und der Interaktion des Benutzers befindet sich das Fragment in einem bestimmten Zustand. Die Zustände können genutzt werden, um zum Beispiel bestimmte Funktionen zu einem Zeitpunkt durchzuführen, oder Daten zu verwalten.\
 Der Lebenszyklus eines Fragments wird folgend dargestellt.
 
-[[https://developer.android.com/images/guide/fragments/fragment-view-lifecycle.png]]\
+[[https://developer.android.com/images/guide/fragments/fragment-view-lifecycle.png|width=600px]]\
 Quelle: https://developer.android.com/images/guide/fragments/fragment-view-lifecycle.png
+
+Der Lebenszyklus einer Activity ist sehr ähnlich und wird daher an dieser Stelle nicht aufgezeigt.\
+
+> Links zur Dokumentation des Lebenszyklus:\
+[Fragment](https://developer.android.com/guide/fragments/lifecycle)\
+[Activity](https://developer.android.com/guide/components/activities/activity-lifecycle)
