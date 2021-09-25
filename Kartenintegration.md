@@ -31,7 +31,9 @@ Der Code zum Aufruf wird folgend dargestellt.
     holder.routeButton.context.startActivity(mapIntent)
 }</code></pre>
 
-[[assets/VendorList_Route.gif]]
+Der Aufruf innerhalb der App wird folgend animiert angezeigt.
+
+[[assets/VendorList_Route.gif|width=300px]]
 
 Die Dokumentation zu Intents kann [hier](https://developer.android.com/reference/kotlin/android/content/Intent) aufgerufen werden.
 
