@@ -10,3 +10,12 @@ Im Rahmen des Guided Project „Kauf Lokal 2.0“ soll von den Studierenden ein 
 
 ### Zielsetzung
 Das Gesamtteam wurde zu Beginn des Semesters mit dem Hauptthema des Projektes konfrontiert. Hier wurde dem Team das allgemeine Themenfeld der lokalen Händler und deren aktuelle Lage vermittelt. Für eine schnelle Hilfe der lokalen Händler wurde vom Product Owner eine Applikation vorgeschlagen, welche in diesem Semester und im Laufe dieses Projektes umgesetzt werden sollte.
+
+Grundsätzlich wurden die folgend aufgelisteten Ziele definiert und im Laufe des Projektes umgesetzt:
+* Entwicklung eines Prototyps – Android-App
+* Entwicklung der Benutzerschnittstelle (Frontend)
+* Entwicklung von Features (Backend)
+* Entwicklung der Schnittstelle zwischen Front- und Backend
+* Erstellung einer Dokumentation (damit der Ergebnis und Entscheidung auch künftig nachvollziehbar sind)
+
+Eine Auflistung und Gewichtung der Ziele kann unter [Miro](https://miro.com/app/board/o9J_lCDHMho=/) nachvollzogen werden. Dort sind auch weitere Projektrelevante Methoden enthalten. Dazu zählt unter anderem die Starfish Methode, die im Rahmen einer wöchentlich stattfindenden Retrospektive durchgeführt wurde. Für weitere Informationen bezüglich des Projektverlaufs sie [[Ablauf und Organisation]].
