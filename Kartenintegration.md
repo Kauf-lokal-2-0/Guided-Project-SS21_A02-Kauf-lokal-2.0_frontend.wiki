@@ -31,9 +31,7 @@ Der Code zum Aufruf wird folgend dargestellt.
     holder.routeButton.context.startActivity(mapIntent)
 }</code></pre>
 
-***
-PLATZHALTER GIF
-***
+[[assets/VendorList_Route.gif]]
 
 Die Dokumentation zu Intents kann [hier](https://developer.android.com/reference/kotlin/android/content/Intent) aufgerufen werden.
 
