@@ -20,4 +20,4 @@ Grundsätzlich wurden die folgend aufgelisteten Ziele definiert und im Laufe des
 * Entwicklung der Schnittstelle zwischen Front- und Backend
 * Erstellung einer Dokumentation (damit die Ergebnisse und Entscheidungen auch künftig nachvollziehbar sind)
 
-Eine Auflistung und Gewichtung der Ziele kann unter [Miro](https://miro.com/app/board/o9J_lCDHMho=/) nachvollzogen werden. Dort sind auch weitere Projektrelevante Methoden enthalten. Dazu zählt unter anderem die Starfish Methode, die im Rahmen einer wöchentlich stattfindenden Retrospektive durchgeführt wurde. Für weitere Informationen bezüglich des Projektverlaufs sie [[Ablauf und Organisation]].
+Eine Auflistung und Gewichtung aller Ziele kann unter [Miro](https://miro.com/app/board/o9J_lCDHMho=/) nachvollzogen werden. Dort sind auch weitere Projektrelevante Methoden enthalten. Dazu zählt unter anderem die Starfish Methode, die im Rahmen einer wöchentlich stattfindenden Retrospektive durchgeführt wurde. Für weitere Informationen bezüglich des Projektverlaufs siehe [[Ablauf und Organisation]].
