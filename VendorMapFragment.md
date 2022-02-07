@@ -10,6 +10,13 @@ Die nachfolgende Animation zeigt die neu angelegte Navigation mit dem Tab-Layout
 
 ## Technische Details
 
+Für die Implementierung wurde sich an der offiziellen Dokumentation orientiert (siehe [developer.android.com](https://developer.android.com/reference/com/google/android/material/tabs/TabLayout) und [material.io](https://material.io/components/tabs/android#using-tabs)). Die Tabs werden mithilfe eines TabLayouts realisiert. Damit die Tabs dynamisch erweiterbar und scrollable sind, wurde das TabLayout mit einem ViewPager kombiniert. Zusätzlich wird demnach ein Adapter benötigt, damit die Anzahl der Tabs durch die Anzahl der hinterlegten Fragmente bestimmt werden kann. Dadurch kann im VendorTabFragment mit nur einer Codezeile ein Tab angelegt werden:
+
+```kotlin
+tabVendorListMapAdapter.addFragment(VendorListFragment(), getString(R.string.tab_list))
+```
+
+
 # Kartenintegration
 
 In dem Tab "Map" wird die Google Maps Karte integriert. Es wurde sich gegen eine OpenSource (siehe [[Kartenintegration]]) entschieden, da die native Google Integration besser unterstützt und [dokumentiert](https://developers.google.com/maps/documentation/android-sdk/start) ist.
