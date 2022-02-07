@@ -20,10 +20,12 @@ Damit die Kartenintegration funktionstüchtig sind, müssen zusätzliche Depende
 
 Zunächst müssen mithilfe des SDK-Managers von Android Studio die Google Play Services ausgewählt und heruntergeladen werden.
 
-[[assets/sdkManager.png|width=300px]]
+[[assets/sdkManager.png|width=1200px]]
 
 Dann wird in der Gradle Build-Datei des Moduls die Dependency ```com.google.android.gms:play-services-maps:18.0.2``` hinzugefügt.
 Die letzte benötigte Abhängigkeit ist der API-Key für die Google Map Zugriffe. Aus Sicherheitsgründen wird der Klartext-Schlüssel in die ```local.properties``` Datei ausgelagert.
+
+[[assets/localProperties.png|width=300px]]
 
  
 
