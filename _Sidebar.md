@@ -12,13 +12,13 @@
 - [[Kommunikation-Backend]]
 - [[Navigation]]
 - [[Kartenintegration]]
-- [[Tab Layout mit Kartenintegration]]
 
 # Hauptfenster
 
 - [[HomeFragment]]
 - [[NewsfeedFragment]]
 - [[VendorListFragment]]
+- [[VendorMapFragment]]
 - [[CouponFragment]]
 
 # Design
