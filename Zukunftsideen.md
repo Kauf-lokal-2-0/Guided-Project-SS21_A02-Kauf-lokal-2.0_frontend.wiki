@@ -13,7 +13,7 @@
    * Umsetzung des ViewModel-Konzepts auch für die umgesetzte Karte
    * Implementierung einer dynamischen Anzeige der Marker. Dafür
       * müssen entweder die Koordinaten der Händler im Backend hinterlegt werden
-      * Oder, aber die Adressen mithilfe des [Geocoder](https://developer.android.com/reference/android/location/Geocoder)s konvertiert werden
+      * oder aber die Adressen mithilfe des [Geocoder](https://developer.android.com/reference/android/location/Geocoder)s konvertiert werden
 * Bei Veränderungen durch Händler (Adresse, Öffnungszeiten, usw.) soll im Backend ein Trigger ein neues Update-Ereignis erzeugt werden
 * Formatierungsmöglichkeiten der Message-Events
 
