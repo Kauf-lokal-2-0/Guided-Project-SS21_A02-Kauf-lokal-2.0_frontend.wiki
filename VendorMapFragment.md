@@ -16,7 +16,9 @@ In dem Tab "Map" wird die Google Maps Karte integriert. Es wurde sich gegen eine
 
 ## Technische Details
 
-Damit die Kartenintegration funktionstüchtig sind, müssen zusätzliche Dependencies hinzugefügt werden. Eine ausführliche Dokumentation zu den konkreten Schritten ist bei den [offiziellen Google Dokumentationen](https://developers.google.com/maps/documentation/android-sdk/start) zu finden. 
+Damit die Kartenintegration funktionstüchtig ist, müssen zusätzliche Dependencies hinzugefügt werden. Eine ausführliche Dokumentation zu den konkreten Schritten ist bei den [offiziellen Google Dokumentationen](https://developers.google.com/maps/documentation/android-sdk/start) zu finden.
+
+### Dependencies
 
 Zunächst müssen mithilfe des SDK-Managers von Android Studio die Google Play Services ausgewählt und heruntergeladen werden.
 
@@ -29,14 +31,38 @@ Die letzte benötigte Abhängigkeit ist der API-Key für die Google Map Zugriffe
 
 Damit das [AndroidManifest.xml](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/blob/master/app/src/main/AndroidManifest.xml) auf den hinterlegten Key zugreifen kann, ist folgender Abschnitt in der Modul Build-Gradle Datei im ```android```-Tag hinterlegt:
 
-```xml
+```gradle
 defaultConfig {
-        Properties properties = new Properties()
-
-        properties.load(project.rootProject.file('local.properties').newDataInputStream())
-        manifestPlaceholders = [mapApiKey: "${properties.getProperty('map.api.key')}"]
+   Properties properties = new Properties()
+   properties.load(project.rootProject.file('local.properties').newDataInputStream())
+   manifestPlaceholders = [mapApiKey: "${properties.getProperty('map.api.key')}"]
 }
 ```
- 
 
+Die Referenz auf die Variable, die den Key speichert, wird anschließend wie folgt im [AndroidManifest.xml](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/blob/master/app/src/main/AndroidManifest.xml) angelegt.
 
+```xml
+<meta-data
+  android:name="com.google.android.geo.API_KEY"
+  android:value="${mapApiKey}"/>
+```
+
+**Hinweis:** Für den API-Key bitte an die Projektleitung wenden ([dietlind.zuehlke@th-koeln.de](mailto:dietlind.zuehlke@th-koeln.de)).
+
+### Fragment
+
+Bisher wird die Karte im VendorMapFragment aufgebaut:
+
+```kotlin
+val location = LatLng(51.0266668, 7.569283)
+
+googleMap.addMarker(MarkerOptions().position(location).title("Marker in Sydney"))
+googleMap.moveCamera(CameraUpdateFactory.zoomTo(18F))
+googleMap.moveCamera(CameraUpdateFactory.newLatLng(location))
+```
+
+Um den Marker zu setzen wird ein Callback verwendet, der ausgeführt wird, sobald die Karte aufgebaut wurde. Damit dieser Marker in einer angemessenen Entfernung angezeigt und zentriert wird, wird die Methode ```moveCamera``` angewendet. Bisher wird lediglich Gummersbach angezeigt, dazu wurden Längen- und Breitengrad statisch hinterlegt. Ein dynamischer Lösungsansatz wird unter [[Zukunftsideen]] vorgeschlagen. 
+
+### Layoutdatei
+
+Die Layout-Datei setzt sich zusammen aus einer Fragment-Container-View. In diese wird die Google Maps Karte zur Laufzeit geladen.
