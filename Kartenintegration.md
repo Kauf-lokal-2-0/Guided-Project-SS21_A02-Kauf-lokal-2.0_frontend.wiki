@@ -1,4 +1,4 @@
-_**UPDATE 07.02.2021** Auf dem experimentellen Branch feature_mapIntegration wurde ein erster Ansatz der Kartenintegration implementiert. Für die Dokumentation siehe [[VendorMapFragment]]_
+_**UPDATE 07.02.2022** Auf dem experimentellen Branch feature_mapIntegration wurde ein erster Ansatz der Kartenintegration implementiert. Für die Dokumentation siehe [[VendorMapFragment]]_
 
 # Integration einer Karte
 
