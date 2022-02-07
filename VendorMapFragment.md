@@ -23,10 +23,20 @@ Zunächst müssen mithilfe des SDK-Managers von Android Studio die Google Play S
 [[assets/sdkManager.png|width=600px]]
 
 Dann wird in der Gradle Build-Datei des Moduls die Dependency ```com.google.android.gms:play-services-maps:18.0.2``` hinzugefügt.
-Die letzte benötigte Abhängigkeit ist der API-Key für die Google Map Zugriffe. Aus Sicherheitsgründen wird der Klartext-Schlüssel in die ```local.properties``` Datei ausgelagert.
+Die letzte benötigte Abhängigkeit ist der API-Key für die Google Map Zugriffe. Aus Sicherheitsgründen wird der Klartext-Schlüssel in die ```local.properties``` Datei ausgelagert. Diese Datei **darf nicht** von Git getrackt werden und verbleibt lokal zum Testen! 
 
 [[assets/localProperties.png|width=600px]]
 
+Damit das [AndroidManifest.xml](https://github.com/Kauf-lokal-2-0/Guided-Project-SS21_A02-Kauf-lokal-2.0_frontend/blob/master/app/src/main/AndroidManifest.xml) auf den hinterlegten Key zugreifen kann, ist folgender Abschnitt in der Modul Build-Gradle Datei im ```android```-Tag hinterlegt:
+
+```xml
+defaultConfig {
+        Properties properties = new Properties()
+
+        properties.load(project.rootProject.file('local.properties').newDataInputStream())
+        manifestPlaceholders = [mapApiKey: "${properties.getProperty('map.api.key')}"]
+}
+```
  
 
 
