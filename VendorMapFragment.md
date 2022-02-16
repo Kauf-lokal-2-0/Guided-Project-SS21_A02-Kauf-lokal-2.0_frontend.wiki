@@ -68,7 +68,7 @@ googleMap.moveCamera(CameraUpdateFactory.zoomTo(18F))
 googleMap.moveCamera(CameraUpdateFactory.newLatLng(location))
 ```
 
-Um den Marker zu setzen wird ein Callback verwendet, der ausgeführt wird, sobald die Karte aufgebaut wurde. Damit dieser Marker in einer angemessenen Entfernung angezeigt und zentriert wird, wird die Methode ```moveCamera``` angewendet. Bisher wird lediglich Gummersbach angezeigt, dazu wurden Längen- und Breitengrad statisch hinterlegt. Ein dynamischer Lösungsansatz wird unter [[Zukunftsideen]] vorgeschlagen. 
+Um den Marker zu setzen wird ein Callback verwendet, der ausgeführt wird, sobald die Karte aufgebaut wurde. ```addMarker``` erlaubt das Setzen eines Markers mithilfe von Koordinaten. Zusätzlich kann ein String hinterlegt werden, der angezeigt wird, sobald der Marker angeklickt wird. Damit dieser Marker in einer angemessenen Entfernung angezeigt und zentriert wird, wird die Methode ```moveCamera``` angewendet. Bisher wird lediglich Gummersbach angezeigt, dazu wurden Längen- und Breitengrad statisch hinterlegt. Ein dynamischer Lösungsansatz wird unter [[Zukunftsideen]] vorgeschlagen. 
 
 ### Layoutdatei
 
